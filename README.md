@@ -50,16 +50,15 @@ All integrations are optional.
 | Create recipes | Mix Player Dye into Player Liquid and use a Spout to convert vanilla blocks. |
 | JEI | Browse recipes, including the shulker conversion that keeps its contents. |
 
-See the [gameplay guide](docs/gameplay.md) for crafting, team setup, liquid behavior, and limits.
 Block names and command feedback support all 137 languages selectable in Minecraft 1.21.1.
 
 ## Installation
 
 1. Use **Minecraft 1.21.1** with **NeoForge 21.1.251 or newer**.
-2. Download the `player-blocks` artifact from a successful [GitHub Actions build](https://github.com/IWasCool/playerblocks-1.21.1/actions/workflows/build.yml) and extract the ZIP, or build from source below. GitHub requires sign-in to download build artifacts.
+2. Build the mod from source using the instructions below.
 3. Put `player_blocks-0.0.2.jar` in the `mods` folder on both the client and server, then launch the game.
 
-The `-sources.jar` is source code for developers. Create and the other integration mods are optional.
+Create and the other integration mods are optional.
 
 ## Build from source
 

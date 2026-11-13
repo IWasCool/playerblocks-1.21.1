@@ -1,7 +1,6 @@
 plugins {
     id 'java-library'
     id 'net.neoforged.moddev' version '2.0.148'
-    id 'idea'
 }
 
 version = mod_version
@@ -10,7 +9,6 @@ base.archivesName = mod_id
 
 java {
     toolchain.languageVersion = JavaLanguageVersion.of(21)
-    withSourcesJar()
 }
 
 repositories {
@@ -48,21 +46,6 @@ neoForge {
     parchment {
         mappingsVersion = project.parchment_mappings_version
         minecraftVersion = project.parchment_minecraft_version
-    }
-
-    runs {
-        client {
-            client()
-        }
-
-        server {
-            server()
-            programArgument '--nogui'
-        }
-
-        configureEach {
-            logLevel = org.slf4j.event.Level.INFO
-        }
     }
 
     mods {
@@ -105,14 +88,4 @@ tasks.withType(Jar).configureEach {
     from('LICENSE') {
         into 'META-INF'
     }
-}
-
-idea.module {
-    downloadSources = true
-    downloadJavadoc = true
-}
-
-// Optional local development configuration is not part of the published source.
-if (file('gradle/local-development.gradle').isFile()) {
-    apply from: 'gradle/local-development.gradle'
 }

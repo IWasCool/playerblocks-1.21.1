@@ -61,3 +61,25 @@ repo/
 crash-reports/
 hs_err_pid*.log
 replay_pid*.log
+
+# Production-source repository: keep local development material untracked.
+/.github/
+/.run/
+/.idea/
+/.vscode/
+/src/clientSmoke/
+/src/testFixtures/
+/docs/
+/scripts/
+/exports/
+/screenshots/
+/AGENTS.md
+/CHANGELOG.md
+/CONTRIBUTING.md
+/MODPACK_STATUS.md
+/MODPACK_STATUS.example.md
+/build/
+/.gradle/
+/logs/
+/run/
+/run-*/
