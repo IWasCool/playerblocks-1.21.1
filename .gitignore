@@ -83,3 +83,9 @@ replay_pid*.log
 /logs/
 /run/
 /run-*/
+
+# Local validation and loose release artifacts
+/src/gameTest/
+/validation/
+*.jar
+!/gradle/wrapper/gradle-wrapper.jar
